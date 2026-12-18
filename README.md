@@ -11,9 +11,12 @@ I work every day with AI as a pair programmer, with rules I write myself.
 
 ## 🧰 Stack
 
-**Backend** · C# · ASP.NET Core MVC · EF Core · SQLite · xUnit
-**Frontend** · JavaScript (vanilla) · HTML / CSS · SVG · Tailwind CSS · React · Angular · jQuery · PWA / IndexedDB
+**Backend** · C# · ASP.NET Core MVC · EF Core · .NET · Python · SQLite · xUnit
+
+**Frontend** · JavaScript (vanilla) · HTML / CSS · SVG · Tailwind CSS · React · Angular · jQuery 
+
 **Games** · Unity 6 (URP) · C# · Netcode for GameObjects
+
 **Tooling** · Git / Git LFS · GitHub Actions · Claude Code · trunk-based workflow with small PRs
 
 ---
